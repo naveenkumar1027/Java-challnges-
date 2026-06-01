@@ -1,0 +1,254 @@
+Java Basic Challenge Mode – Completed Challenges
+
+Challenge 1: Variables and Output
+Aim
+
+Store your name and age and print them.
+
+Solution
+public class Main {
+    public static void main(String[] args) {
+
+        String name = "Naveen";
+        int age = 21;
+
+        System.out.println("My name is " + name);
+        System.out.println("My age is " + age);
+    }
+}
+
+
+Challenge 2: College, Department, CGPA
+Aim
+
+Store and print college name, department, and CGPA.
+
+Solution
+public class Main {
+    public static void main(String[] args) {
+
+        String college = "ABC College";
+        String department = "AIML";
+        double cgpa = 6.9;
+
+        System.out.println("College: " + college);
+        System.out.println("Department: " + department);
+        System.out.println("CGPA: " + cgpa);
+    }
+}
+
+
+Challenge 3: Addition of Two Numbers
+Aim
+
+Store two numbers, add them, and print the result.
+
+Solution
+public class Main {
+    public static void main(String[] args) {
+
+        int a = 10;
+        int b = 20;
+
+        int sum = a + b;
+
+        System.out.println("Sum is " + sum);
+    }
+}
+
+
+Challenge 4: Total Marks
+Aim
+
+Store marks of 3 subjects and find total marks.
+
+Solution
+public class Main {
+    public static void main(String[] args) {
+
+        int sub1 = 86;
+        int sub2 = 99;
+        int sub3 = 100;
+
+        int total = sub1 + sub2 + sub3;
+
+        System.out.println("Total Marks = " + total);
+    }
+}
+
+
+Challenge 5: Average Marks
+Aim
+
+Store student name and 5 subject marks and find average.
+
+Solution
+public class Main {
+    public static void main(String[] args) {
+
+        String name = "Naveenkumar S";
+
+        int sub1 = 100;
+        int sub2 = 99;
+        int sub3 = 98;
+        int sub4 = 97;
+        int sub5 = 96;
+
+        int total = sub1 + sub2 + sub3 + sub4 + sub5;
+
+        double average = total / 5.0;
+
+        System.out.println("Student Name: " + name);
+        System.out.println("Average Mark: " + average);
+    }
+}
+
+
+Challenge 6: Pass or Fail
+Aim
+
+Check whether a student passes or fails.
+
+Solution
+public class Main {
+    public static void main(String[] args) {
+
+        int mark = 75;
+
+        if (mark >= 50) {
+            System.out.println("Pass");
+        } else {
+            System.out.println("Fail");
+        }
+    }
+}
+
+
+Challenge 7: Even or Odd
+Aim
+
+Check whether a number is even or odd.
+
+Solution
+public class Main {
+    public static void main(String[] args) {
+
+        int num = 75;
+
+        if (num % 2 == 0) {
+            System.out.println("Even Number");
+        } else {
+            System.out.println("Odd Number");
+        }
+    }
+}
+
+
+Challenge 8: User Input
+Aim
+
+Get name and age from the user and display them.
+
+Solution
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        String name = sc.nextLine();
+        int age = sc.nextInt();
+
+        System.out.println("Welcome " + name);
+        System.out.println("Age is " + age);
+    }
+}
+
+
+Challenge 9: Calculator
+Aim
+
+Perform addition, subtraction, multiplication, and division.
+
+Solution
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        int num1 = sc.nextInt();
+        int num2 = sc.nextInt();
+
+        System.out.println("Addition = " + (num1 + num2));
+        System.out.println("Subtraction = " + (num1 - num2));
+        System.out.println("Multiplication = " + (num1 * num2));
+        System.out.println("Division = " + (num1 / num2));
+    }
+}
+
+
+Challenge 10: Print 1 to 10
+Aim
+
+Print numbers from 1 to 10 using a for loop.
+
+Solution
+public class Main {
+    public static void main(String[] args) {
+
+        for (int i = 1; i <= 10; i++) {
+            System.out.println(i);
+        }
+    }
+}
+
+
+Challenge 11: Print 10 to 1
+Aim
+
+Print numbers from 10 to 1 using a for loop.
+
+Solution
+public class Main {
+    public static void main(String[] args) {
+
+        for (int i = 10; i >= 1; i--) {
+            System.out.println(i);
+        }
+    }
+}
+
+
+Challenge 12: Print Even Numbers
+Aim
+
+Print even numbers from 1 to 10.
+
+Solution
+public class Main {
+    public static void main(String[] args) {
+
+        for (int i = 2; i <= 10; i += 2) {
+            System.out.println(i);
+        }
+    }
+}
+
+
+Challenge 13: Multiplication Table
+Aim
+
+Print the multiplication table of 5.
+
+Solution
+public class Main {
+    public static void main(String[] args) {
+
+        for (int i = 1; i <= 10; i++) {
+            System.out.println("5 x " + i + " = " + (5 * i));
+        }
+    }
+}
