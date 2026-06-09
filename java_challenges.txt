@@ -252,3 +252,915 @@ public class Main {
         }
     }
 }
+
+
+Challenge 14: Even Number Method
+Aim
+
+Check whether a number is even using a method.
+
+Solution
+public class Main {
+
+    public static boolean isEven(int num) {
+
+        if (num % 2 == 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isEven(4));
+    }
+}
+
+
+Challenge 15: Square of a Number
+Aim
+
+Find the square of a number using a method.
+
+Solution
+public class Main {
+
+    public static int square(int num) {
+
+        return num * num;
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(square(5));
+    }
+}
+
+
+Challenge 16: Maximum of Two Numbers
+Aim
+
+Find the larger of two numbers.
+
+Solution
+public class Main {
+
+    public static int findMax(int a, int b) {
+
+        if (a > b) {
+            return a;
+        } else {
+            return b;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(findMax(10, 20));
+    }
+}
+
+
+Challenge 17: Count Digits
+Aim
+
+Count the number of digits in a number.
+
+Solution
+public class Main {
+
+    public static int countDigits(int num) {
+
+        int count = 0;
+
+        while (num > 0) {
+            count++;
+            num = num / 10;
+        }
+
+        return count;
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(countDigits(12345));
+    }
+}
+
+
+Challenge 18: Sum of Two Numbers
+Aim
+
+Find the sum of two numbers.
+
+Solution
+public class Main {
+
+    public static int sum(int a, int b) {
+
+        return a + b;
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(sum(10, 20));
+    }
+}
+
+
+Challenge 19: Multiplication of Two Numbers
+Aim
+
+Find the product of two numbers.
+
+Solution
+public class Main {
+
+    public static int multiply(int a, int b) {
+
+        return a * b;
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(multiply(5, 4));
+    }
+}
+
+
+Challenge 20: Minimum of Two Numbers
+Aim
+
+Find the smaller of two numbers.
+
+Solution
+public class Main {
+
+    public static int findMin(int a, int b) {
+
+        if (a < b) {
+            return a;
+        } else {
+            return b;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(findMin(10, 20));
+    }
+}
+
+
+Challenge 21: Absolute Value
+Aim
+
+Find the absolute value of a number.
+
+Solution
+public class Main {
+
+    public static int absolute(int num) {
+
+        return Math.abs(num);
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(absolute(-5));
+    }
+}
+
+
+Challenge 22: Positive Number Check
+Aim
+
+Check whether a number is positive.
+
+Solution
+public class Main {
+
+    public static boolean isPositive(int num) {
+
+        if (num > 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isPositive(10));
+    }
+}
+
+
+Challenge 23: Negative Number Check
+Aim
+
+Check whether a number is negative.
+
+Solution
+public class Main {
+
+    public static boolean isNegative(int num) {
+
+        if (num < 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isNegative(-5));
+    }
+}
+
+Challenge 24: Cube of a Number
+Aim
+
+Find the cube of a number using a method.
+
+Solution
+public class Main {
+
+    public static int cube(int num) {
+
+        return num * num * num;
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(cube(3));
+    }
+}
+
+
+Challenge 25: Average of Two Numbers
+Aim
+
+Find the average of two numbers.
+
+Solution
+public class Main {
+
+    public static double average(int a, int b) {
+
+        return (a + b) / 2.0;
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(average(10, 20));
+    }
+}
+
+
+Challenge 26: Subtraction of Two Numbers
+Aim
+
+Find the difference between two numbers.
+
+Solution
+public class Main {
+
+    public static int subtract(int a, int b) {
+
+        return a - b;
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(subtract(20, 10));
+    }
+}
+
+
+Challenge 27: Remainder of Two Numbers
+Aim
+
+Find the remainder when one number is divided by another.
+
+Solution
+public class Main {
+
+    public static int remainder(int a, int b) {
+
+        return a % b;
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(remainder(10, 3));
+    }
+}
+
+
+Challenge 28: Zero Check
+Aim
+
+Check whether a number is zero.
+
+Solution
+public class Main {
+
+    public static boolean isZero(int num) {
+
+        if (num == 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isZero(0));
+    }
+}
+
+
+Challenge 29: Largest of Three Numbers
+Aim
+
+Find the largest among three numbers.
+
+Solution
+public class Main {
+
+    public static int findLargest(int a, int b, int c) {
+
+        if (a > b && a > c) {
+            return a;
+        } else if (b > a && b > c) {
+            return b;
+        } else {
+            return c;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(findLargest(10, 20, 30));
+    }
+}
+
+
+Challenge 30: Smallest of Three Numbers
+Aim
+
+Find the smallest among three numbers.
+
+Solution
+public class Main {
+
+    public static int findSmallest(int a, int b, int c) {
+
+        if (a < b && a < c) {
+            return a;
+        } else if (b < a && b < c) {
+            return b;
+        } else {
+            return c;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(findSmallest(10, 20, 30));
+    }
+}
+
+
+Challenge 31: Multiple of 5
+Aim
+
+Check whether a number is a multiple of 5.
+
+Solution
+public class Main {
+
+    public static boolean isMultipleOf5(int num) {
+
+        if (num % 5 == 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isMultipleOf5(10));
+    }
+}
+
+
+Challenge 32: Divisible by 3 and 5
+Aim
+
+Check whether a number is divisible by both 3 and 5.
+
+Solution
+public class Main {
+
+    public static boolean isDivisibleBy3And5(int num) {
+
+        if (num % 3 == 0 && num % 5 == 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isDivisibleBy3And5(15));
+    }
+}
+
+
+Challenge 33: Two-Digit Number Check
+Aim
+
+Check whether a number is a two-digit number.
+
+Solution
+public class Main {
+
+    public static boolean isTwoDigit(int num) {
+
+        if (num >= 10 && num <= 99) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isTwoDigit(45));
+    }
+}
+
+
+Challenge 34: Number in Range
+Aim
+
+Check whether a number is between 1 and 100.
+
+Solution
+public class Main {
+
+    public static boolean isInRange(int num) {
+
+        if (num >= 1 && num <= 100) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isInRange(50));
+    }
+}
+
+
+Challenge 35: Vowel Check
+Aim
+
+Check whether a character is a vowel.
+
+Solution
+public class Main {
+
+    public static boolean isVowel(char ch) {
+
+        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+            ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isVowel('a'));
+    }
+}
+
+
+Challenge 36: Uppercase Character Check
+Aim
+
+Check whether a character is uppercase.
+
+Solution
+public class Main {
+
+    public static boolean isUpperCase(char ch) {
+
+        if (ch >= 'A' && ch <= 'Z') {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isUpperCase('A'));
+    }
+}
+
+
+Challenge 37: Digit Check
+Aim
+
+Check whether a character is a digit.
+
+Solution
+public class Main {
+
+    public static boolean isDigit(char ch) {
+
+        if (ch >= '0' && ch <= '9') {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isDigit('9'));
+    }
+}
+
+
+Challenge 38: Lowercase Character Check
+Aim
+
+Check whether a character is lowercase.
+
+Solution
+public class Main {
+
+    public static boolean isLowerCase(char ch) {
+
+        if (ch >= 'a' && ch <= 'z') {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isLowerCase('a'));
+    }
+}
+
+
+Challenge 39: Greater Than 100
+Aim
+
+Check whether a number is greater than 100.
+
+Solution
+public class Main {
+
+    public static boolean isGreaterThan100(int num) {
+
+        if (num > 100) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isGreaterThan100(150));
+    }
+}
+
+
+Challenge 40: Less Than 50
+Aim
+
+Check whether a number is less than 50.
+
+Solution
+public class Main {
+
+    public static boolean isLessThan50(int num) {
+
+        if (num < 50) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isLessThan50(25));
+    }
+}
+
+
+Challenge 41: Divisible by 3 or 5
+Aim
+
+Check whether a number is divisible by 3 or 5.
+
+Solution
+public class Main {
+
+    public static boolean isDivisibleBy3Or5(int num) {
+
+        if (num % 3 == 0 || num % 5 == 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isDivisibleBy3Or5(15));
+    }
+}
+
+
+Challenge 42: Multiple of 10
+Aim
+
+Check whether a number is a multiple of 10.
+
+Solution
+public class Main {
+
+    public static boolean isMultipleOf10(int num) {
+
+        if (num % 10 == 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isMultipleOf10(20));
+    }
+}
+
+
+Challenge 43: Equal Numbers Check
+Aim
+
+Check whether two numbers are equal.
+
+Solution
+public class Main {
+
+    public static boolean isEqual(int a, int b) {
+
+        if (a == b) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isEqual(10, 10));
+    }
+}
+
+
+Challenge 44: Not Equal Numbers Check
+Aim
+
+Check whether two numbers are not equal.
+
+Solution
+public class Main {
+
+    public static boolean isNotEqual(int a, int b) {
+
+        if (a != b) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isNotEqual(10, 20));
+    }
+}
+
+
+Challenge 45: Number is Positive or Negative
+Aim
+
+Check whether a number is positive or negative.
+
+Solution
+public class Main {
+
+    public static String checkSign(int num) {
+
+        if (num >= 0) {
+            return "Positive";
+        } else {
+            return "Negative";
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(checkSign(-5));
+    }
+}
+
+
+Challenge 46: Greater of Two Numbers
+Aim
+
+Return the greater of two numbers.
+
+Solution
+public class Main {
+
+    public static int greater(int a, int b) {
+
+        if (a > b) {
+            return a;
+        } else {
+            return b;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(greater(15, 20));
+    }
+}
+
+
+Challenge 47: Smaller of Two Numbers
+Aim
+
+Return the smaller of two numbers.
+
+Solution
+public class Main {
+
+    public static int smaller(int a, int b) {
+
+        if (a < b) {
+            return a;
+        } else {
+            return b;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(smaller(15, 20));
+    }
+}
+
+
+Challenge 48: Number is Divisible by 2
+Aim
+
+Check whether a number is divisible by 2.
+
+Solution
+public class Main {
+
+    public static boolean isDivisibleBy2(int num) {
+
+        if (num % 2 == 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isDivisibleBy2(8));
+    }
+}
+
+
+Challenge 49: Number is Divisible by 7
+Aim
+
+Check whether a number is divisible by 7.
+
+Solution
+public class Main {
+
+    public static boolean isDivisibleBy7(int num) {
+
+        if (num % 7 == 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isDivisibleBy7(21));
+    }
+}
+Challenge 50: Character is Alphabet
+Aim
+
+Check whether a character is an alphabet.
+
+Solution
+public class Main {
+
+    public static boolean isAlphabet(char ch) {
+
+        if ((ch >= 'A' && ch <= 'Z') ||
+            (ch >= 'a' && ch <= 'z')) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isAlphabet('A'));
+    }
+}
+
+
+Challenge 51: Character is Special Character
+Aim
+
+Check whether a character is a special character.
+
+Solution
+public class Main {
+
+    public static boolean isSpecialCharacter(char ch) {
+
+        if (!((ch >= 'A' && ch <= 'Z') ||
+              (ch >= 'a' && ch <= 'z') ||
+              (ch >= '0' && ch <= '9'))) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isSpecialCharacter('@'));
+    }
+}
+
+
+Challenge 52: Number Between 10 and 50
+Aim
+
+Check whether a number is between 10 and 50.
+
+Solution
+public class Main {
+
+    public static boolean isBetween10And50(int num) {
+
+        if (num >= 10 && num <= 50) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println(isBetween10And50(25));
+    }
+}
