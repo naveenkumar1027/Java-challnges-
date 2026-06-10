@@ -1164,3 +1164,603 @@ public class Main {
         System.out.println(isBetween10And50(25));
     }
 }
+
+
+# Challenge 54: Count Even Numbers in Array
+
+## Aim
+
+Count the number of even numbers in an array.
+
+## Solution
+
+```java
+class Main {
+    public static int countEven(int[] arr) {
+        int even = 0;
+
+        for(int i = 0; i < arr.length; i++) {
+            if(arr[i] % 2 == 0) {
+                even++;
+            }
+        }
+
+        return even;
+    }
+
+    public static void main(String[] args) {
+        int[] arr = {2, 5, 8, 11, 14};
+
+        System.out.println(countEven(arr));
+    }
+}
+```
+
+
+# Challenge 55: ArrayList Add Elements
+
+## Aim
+
+Add elements to an ArrayList using `add()`.
+
+## Solution
+
+```java
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(40);
+        list.add(50);
+
+        for(int i = 0; i < list.size(); i++) {
+            System.out.print(list.get(i) + " ");
+        }
+    }
+}
+```
+
+
+# Challenge 56: ArrayList Size
+
+## Aim
+
+Find the size of an ArrayList using `size()`.
+
+## Solution
+
+```java
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(40);
+        list.add(50);
+
+        System.out.println(list.size());
+    }
+}
+```
+
+
+# Challenge 57: Get Element from ArrayList
+
+## Aim
+
+Print the element at index 2 using `get()`.
+
+## Solution
+
+```java
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(40);
+        list.add(50);
+
+        System.out.println(list.get(2));
+    }
+}
+```
+
+
+# Challenge 58: Update Element in ArrayList
+
+## Aim
+
+Update an element using `set()`.
+
+## Solution
+
+```java
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(40);
+        list.add(50);
+
+        list.set(1, 25);
+
+        System.out.println(list);
+    }
+}
+```
+
+
+# Challenge 59: Remove Element by Index
+
+## Aim
+
+Remove an element from ArrayList using index.
+
+## Solution
+
+```java
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(40);
+        list.add(50);
+
+        list.remove(3);
+
+        System.out.println(list);
+    }
+}
+```
+
+
+
+# Challenge 60: Check Element Exists
+
+## Aim
+
+Check whether an element exists in an ArrayList using `contains()`.
+
+## Solution
+
+```java
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(40);
+        list.add(50);
+
+        System.out.println(list.contains(30));
+    }
+}
+```
+
+Challenge 61: Find Index of an Element
+Aim
+
+Find the index of an element in an ArrayList using indexOf().
+
+Solution
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(40);
+        list.add(50);
+
+        System.out.println(list.indexOf(40));
+    }
+}
+
+
+Challenge 62: Check if ArrayList is Empty
+Aim
+
+Check whether an ArrayList is empty using isEmpty().
+
+Solution
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        System.out.println(list.isEmpty());
+    }
+}
+
+
+Challenge 63: Clear All Elements
+Aim
+
+Remove all elements from an ArrayList using clear().
+
+Solution
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(40);
+        list.add(50);
+
+        list.clear();
+
+        System.out.println(list.size());
+    }
+}
+
+
+Challenge 64: Add Element at Specific Index
+Aim
+
+Insert an element at a specific index using add(index, element).
+
+Solution
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(40);
+        list.add(50);
+
+        list.add(2, 25);
+
+        System.out.println(list);
+    }
+}
+
+
+Challenge 65: Find Last Index of an Element
+Aim
+
+Find the last occurrence of an element using lastIndexOf().
+
+Solution
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(20);
+        list.add(50);
+
+        System.out.println(list.lastIndexOf(20));
+    }
+}
+
+
+Challenge 66: Copy One ArrayList to Another
+Aim
+
+Copy all elements from one ArrayList to another using addAll().
+
+Solution
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list1 = new ArrayList<>();
+        ArrayList<Integer> list2 = new ArrayList<>();
+
+        list1.add(10);
+        list1.add(20);
+        list1.add(30);
+        list1.add(20);
+        list1.add(50);
+
+        list2.addAll(list1);
+
+        System.out.println(list2);
+    }
+}
+
+
+Challenge 67: Remove Element by Value
+Aim
+
+Remove an element by value using remove(Object).
+
+Solution
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list1 = new ArrayList<>();
+        ArrayList<Integer> list2 = new ArrayList<>();
+
+        list1.add(10);
+        list1.add(20);
+        list1.add(30);
+        list1.add(40);
+        list1.add(50);
+
+        list2.addAll(list1);
+
+        list2.remove(Integer.valueOf(20));
+
+        System.out.println(list2);
+    }
+}
+
+
+# Challenge 68: Convert ArrayList to Array
+
+## Aim
+
+Convert an ArrayList to an array using `toArray()` and print all elements.
+
+## Solution
+
+```java
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(40);
+        list.add(50);
+
+        Object[] arr = list.toArray();
+
+        for(int i = 0; i < arr.length; i++) {
+            System.out.println(arr[i]);
+        }
+    }
+}
+```
+
+# Challenge 69: Get SubList
+
+## Aim
+
+Get a portion of an ArrayList using `subList()`.
+
+## Solution
+
+```java
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(40);
+        list.add(50);
+
+        System.out.println(list.subList(1, 4));
+    }
+}
+```
+
+# Challenge 70: Sort an ArrayList
+
+## Aim
+
+Sort an ArrayList in ascending order using `Collections.sort()`.
+
+## Solution
+
+```java
+import java.util.ArrayList;
+import java.util.Collections;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(40);
+        list.add(50);
+        list.add(10);
+        list.add(80);
+        list.add(1000);
+
+        Collections.sort(list);
+
+        System.out.println(list);
+    }
+}
+```
+
+# Challenge 71: Reverse an ArrayList
+
+## Aim
+
+Reverse an ArrayList using `Collections.reverse()`.
+
+## Solution
+
+```java
+import java.util.ArrayList;
+import java.util.Collections;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(40);
+        list.add(50);
+
+        Collections.reverse(list);
+
+        System.out.println(list);
+    }
+}
+```
+
+# Challenge 72: Compare Two Lists
+
+## Aim
+
+Compare two ArrayLists using `equals()`.
+
+## Solution
+
+```java
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list1 = new ArrayList<>();
+        ArrayList<Integer> list2 = new ArrayList<>();
+
+        list1.add(10);
+        list1.add(20);
+        list1.add(30);
+        list1.add(40);
+        list1.add(50);
+
+        list2.add(10);
+        list2.add(20);
+        list2.add(30);
+        list2.add(40);
+        list2.add(50);
+
+        System.out.println(list1.equals(list2));
+    }
+}
+```
+
+# Challenge 73: Remove Common Elements
+
+## Aim
+
+Remove all elements from one list that are present in another list using `removeAll()`.
+
+## Solution
+
+```java
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list1 = new ArrayList<>();
+        ArrayList<Integer> list2 = new ArrayList<>();
+
+        list1.add(10);
+        list1.add(20);
+        list1.add(30);
+        list1.add(40);
+        list1.add(50);
+
+        list2.add(10);
+        list2.add(30);
+        list2.add(50);
+
+        list1.removeAll(list2);
+
+        System.out.println(list1);
+    }
+}
+```
+
+# Challenge 74: Keep Common Elements
+
+## Aim
+
+Keep only the common elements between two lists using `retainAll()`.
+
+## Solution
+
+```java
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<Integer> list1 = new ArrayList<>();
+        ArrayList<Integer> list2 = new ArrayList<>();
+
+        list1.add(10);
+        list1.add(20);
+        list1.add(30);
+        list1.add(40);
+        list1.add(50);
+
+        list2.add(10);
+        list2.add(30);
+        list2.add(50);
+
+        list1.retainAll(list2);
+
+        System.out.println(list1);
+    }
+}
+```
